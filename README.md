@@ -22,8 +22,8 @@ It combines **Vector Search** (semantic understanding) with **Metadata Filtering
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/princekumar828/claimAssistant.git
-cd claimAssistant
+git clone https://github.com/DEEPAKDWIVED/claimassistant
+cd claimassistant
 ```
 
 ### 2. Configure Environment
